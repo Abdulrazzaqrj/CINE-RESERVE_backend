@@ -1,0 +1,15 @@
+# Render Blueprint. Assumes this folder is the root of its own GitHub repository.
+services:
+  - type: web
+    name: cinema-backend
+    runtime: docker
+    plan: free
+    envVars:
+      - key: DB_URL
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: FRONTEND_URL
+        sync: false
